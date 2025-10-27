@@ -1,0 +1,5 @@
+{
+  "name": "Kickstarter Tabletop Guided Tour",
+  "description": "A single-page, responsive web app that teaches the essentials of recent Kickstarter tabletop successes and outlines a plan for what to do next. It's a short, visual, link-rich, and educational guided tour.",
+  "requestFramePermissions": []
+}
